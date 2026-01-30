@@ -1,6 +1,6 @@
-# Template de Proyectos
+# Flash Helper
 
-> Plantilla base para proyectos web con configuración completa de Antigravity (skills, rules, workflows)
+> Aplicación de flashcards educativos con doble interfaz (móvil/desktop)
 
 ## 📁 Estructura del Proyecto
 
